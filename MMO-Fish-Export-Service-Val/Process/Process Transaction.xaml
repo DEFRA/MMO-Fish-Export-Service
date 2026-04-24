@@ -4122,7 +4122,7 @@
                                                   <av:PointCollection x:Key="ConnectorLocation">393.20000000000005,1187.243230675233 393.20000000000005,1252.243230675233</av:PointCollection>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <Sequence DisplayName="Move Email" sap:VirtualizedContainerService.HintSize="586,3364.4" sap2010:WorkflowViewState.IdRef="Sequence_361">
+                                              <Sequence DisplayName="Move Email" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_361">
                                                 <Sequence.Variables>
                                                   <Variable x:TypeArguments="x:String" Name="strEmailBody" />
                                                   <Variable x:TypeArguments="x:String" Name="strTo" />
@@ -4156,7 +4156,7 @@
                                                           </scg:Dictionary>
                                                         </sap:WorkflowViewStateService.ViewState>
                                                         <de:Get_Folder_ID DisplayName="Get Folder ID - Exchange - Rejected" sap:VirtualizedContainerService.HintSize="382,280.4" sap2010:WorkflowViewState.IdRef="Get_Folder_ID_10" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strFolderPath="[g_Config(&quot;Outlook - Rejected&quot;).ToString]" out_strFolderID="[strFolderID]" />
-                                                        <de:Move_Email out_strNEWEmailID="{x:Null}" DisplayName="Move Email - Rejected" sap:VirtualizedContainerService.HintSize="382,324" sap2010:WorkflowViewState.IdRef="Move_Email_6" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strEmailID="[g_TransactionItem(0).ToString]" in_strNewFolderID="[strFolderIDInProgress]" />
+                                                        <de:Move_Email out_strNEWEmailID="{x:Null}" DisplayName="Move Email - Rejected" sap:VirtualizedContainerService.HintSize="382,324" sap2010:WorkflowViewState.IdRef="Move_Email_6" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strEmailID="[g_TransactionItem(0).ToString]" in_strNewFolderID="[strFolderID]" />
                                                       </Sequence>
                                                     </If.Then>
                                                     <If.Else>
@@ -4177,7 +4177,7 @@
                                                               <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="382,123.2" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="[g_Config(&quot;Outlook - Completed&quot;).ToString]" />
                                                               <de:Get_Folder_ID DisplayName="Get Folder ID - Exchange - Completed" sap:VirtualizedContainerService.HintSize="382,280.4" sap2010:WorkflowViewState.IdRef="Get_Folder_ID_11" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strFolderPath="[g_Config(&quot;Outlook - Completed&quot;).ToString]" out_strFolderID="[strFolderID]" />
                                                               <ui:Comment sap:VirtualizedContainerService.HintSize="382,88.4" sap2010:WorkflowViewState.IdRef="Comment_2" Text="// Error Here" />
-                                                              <de:Move_Email out_strNEWEmailID="{x:Null}" DisplayName="Move Email - Completed" sap:VirtualizedContainerService.HintSize="382,324" sap2010:WorkflowViewState.IdRef="Move_Email_7" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strEmailID="[g_TransactionItem(0).ToString]" in_strNewFolderID="[strFolderIDInProgress]" />
+                                                              <de:Move_Email out_strNEWEmailID="{x:Null}" DisplayName="Move Email - Completed" sap:VirtualizedContainerService.HintSize="382,324" sap2010:WorkflowViewState.IdRef="Move_Email_7" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strEmailID="[g_TransactionItem(0).ToString]" in_strNewFolderID="[strFolderID]" />
                                                             </Sequence>
                                                           </If.Then>
                                                           <If.Else>
@@ -6642,7 +6642,7 @@
                   <av:Size x:Key="ShapeSize">110,70</av:Size>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Sequence DisplayName="Move Email to General Enquiries" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_9">
+              <Sequence DisplayName="Move Email to General Enquiries" sap:VirtualizedContainerService.HintSize="484,1142.4" sap2010:WorkflowViewState.IdRef="Sequence_9">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -6662,7 +6662,7 @@
                   </sap:WorkflowViewStateService.ViewState>
                   <da:Get_Bearer_Token DisplayName="Get Bearer Token" sap:VirtualizedContainerService.HintSize="416,280.4" sap2010:WorkflowViewState.IdRef="Get_Bearer_Token_3" in_strClientID="[(New System.Net.NetworkCredential(&quot;&quot;, g_credExchangeUsername)).SecurePassword]" in_strClientSecret="[g_credExchangePassword]" in_strTenantID="[(New System.Net.NetworkCredential(&quot;&quot;, &quot;770a2450-0227-4c62-90c7-4e38537f1102&quot;)).SecurePassword]" out_strBearerToken="[BearerToken]" />
                   <de:Get_Folder_ID DisplayName="Get Folder ID - Exchange - General Enquiries" sap:VirtualizedContainerService.HintSize="416,280.4" sap2010:WorkflowViewState.IdRef="Get_Folder_ID_5" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strFolderPath="[g_Config(&quot;Outlook - General Enquiries&quot;).ToString]" out_strFolderID="[strFolderID]" />
-                  <de:Move_Email out_strNEWEmailID="{x:Null}" DisplayName="Move Email - Gen Enquiries" sap:VirtualizedContainerService.HintSize="416,324" sap2010:WorkflowViewState.IdRef="Move_Email_3" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strEmailID="[g_TransactionItem(0).ToString]" in_strNewFolderID="[strFolderIDInProgress]" />
+                  <de:Move_Email out_strNEWEmailID="{x:Null}" DisplayName="Move Email - Gen Enquiries" sap:VirtualizedContainerService.HintSize="416,324" sap2010:WorkflowViewState.IdRef="Move_Email_3" in_strBearerToken="[BearerToken]" in_strEmailAccount="[g_Config(&quot;Outlook - Account&quot;).ToString]" in_strEmailID="[g_TransactionItem(0).ToString]" in_strNewFolderID="[strFolderID]" />
                 </Sequence>
                 <Assign DisplayName="Assign Exit Point - General Enquiry" sap:VirtualizedContainerService.HintSize="450,105.6" sap2010:WorkflowViewState.IdRef="Assign_5">
                   <Assign.To>
